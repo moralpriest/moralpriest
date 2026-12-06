@@ -29,3 +29,4 @@
 ---
 
 <p align="center"><sub>Privacy is a right, not a feature.</sub></p>
+<p align="center"><sub>XMR: <code>869qCzHTLkJEX4Q9B1KK8sdFroX1FQt1hWgojzVjSsAwDFrESZox3DeCGDNwcQTtR74jwawfAkKYh3WzHLPXT8C93XCtos6</code></sub></p>
