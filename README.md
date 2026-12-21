@@ -17,22 +17,15 @@
 
 ---
 
-### Building on Monero
+### Projects
 
-| Project | What it does |
-| :-- | :-- |
-| **[xmrtui](https://github.com/moralpriest/xmrtui)** | Terminal Monero wallet and MCP server for AI agents, written in Rust |
-
----
-
-### Building on DERO
-
-| Project | What it does |
-| :-- | :-- |
-| **[derotui](https://github.com/moralpriest/derotui)** | Terminal wallet for DERO, written in Go |
-| **[deronode](https://github.com/moralpriest/deronode)** | All-in-one DERO node installer and manager |
-| **[deromine](https://github.com/moralpriest/deromine)** | All-in-one DERO miner setup |
-| **[tela-gateway](https://github.com/moralpriest/tela-gateway)** | Public HTTP gateway for on-chain TELA apps |
+| Project | Ecosystem | What it does |
+| :-- | :-- | :-- |
+| **[xmrtui](https://github.com/moralpriest/xmrtui)** | Monero | Terminal Monero wallet and MCP server for AI agents, written in Rust |
+| **[derotui](https://github.com/moralpriest/derotui)** | DERO | Terminal wallet for DERO, written in Go |
+| **[deronode](https://github.com/moralpriest/deronode)** | DERO | All-in-one DERO node installer and manager |
+| **[deromine](https://github.com/moralpriest/deromine)** | DERO | All-in-one DERO miner setup |
+| **[tela-gateway](https://github.com/moralpriest/tela-gateway)** | DERO | Public HTTP gateway for on-chain TELA apps |
 
 ---
 
