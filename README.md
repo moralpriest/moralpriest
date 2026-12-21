@@ -17,6 +17,14 @@
 
 ---
 
+### Building on Monero
+
+| Project | What it does |
+| :-- | :-- |
+| **[xmrtui](https://github.com/moralpriest/xmrtui)** | Terminal Monero wallet and MCP server for AI agents, written in Rust |
+
+---
+
 ### Building on DERO
 
 | Project | What it does |
